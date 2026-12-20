@@ -1,6 +1,8 @@
 # ESP32-Robotic-Arm
 An ESP32-based robotic arm developd using the Arduino IDE, featuring custom-designed mechanical components 3D-printed on a Bambu Lab printer
+这是一个基于ESP32的机械臂项目，编程平台为Arduino IDE 
 
+# 
 | 类别 | 项目 | 设计规格 |
 |---|---|---|
 | 基础参数 | 自由度 | 3 DOF |
