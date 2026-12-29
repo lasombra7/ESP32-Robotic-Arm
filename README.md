@@ -1,10 +1,5 @@
 # ESP32 Robotic Arm｜ESP32 三自由度机械臂
 
-![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
-![Platform](https://img.shields.io/badge/Platform-ESP32-blue)
-![Language](https://img.shields.io/badge/Language-C%2B%2B-orange)
-![CAD](https://img.shields.io/badge/CAD-Fusion%20360-red)
-
 ## 1. 项目简介（Overview）
 
 本项目旨在从零开始设计并制作一台基于 ESP32 的桌面级三自由度机械臂。
